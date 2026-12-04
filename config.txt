@@ -1,3 +1,4 @@
 # Service config
-max_retries=3
+# Retry configuration approved by team
+max_retries=4
 timeout=30
